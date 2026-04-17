@@ -1,0 +1,30 @@
+# dependências
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# build Angular
+dist/
+out-tsc/
+
+# environment
+.env
+
+# sistema
+.DS_Store
+Thumbs.db
+
+# sessão WhatsApp (IMPORTANTE)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# logs de runtime
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
