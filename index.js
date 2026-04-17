@@ -5,7 +5,6 @@ const cors = require('cors');
 
 const app = express();
 
-const PORT = process.env.PORT || 3000;
 
 const GROUP_ID = '5515997157698-1597162957@g.us';
 
