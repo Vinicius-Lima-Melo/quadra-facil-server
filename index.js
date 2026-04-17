@@ -11,7 +11,7 @@ const GROUP_ID = '5515997157698-1597162957@g.us';
 
 let ultimaMensagem = null;
 app.use(cors({
-  origin: 'http://localhost:4200'
+  origin: '*'
 }));
 const client = new Client({
   authStrategy: new LocalAuth({
